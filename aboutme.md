@@ -24,7 +24,7 @@ Obtained my Ph.D. in Astronomy@UTokyo (supervised by
 
 <p class="about-text">
 <span class="fa fa-code about-icon"></span>
-I enjoy writing open source tools for research and teaching, such as <a href="https://github.com/jpdeleon/quicklook">quicklook</a>.
+I enjoy writing open source tools for research and teaching, such as <a href="https://github.com/jpdeleon/quicklook">quicklook</a> and <a href="https://muscat-team.github.io/muscatdb/">muscatdb</a>.
 </p>
 
 <p class="about-text">
