@@ -8,9 +8,13 @@ carbonads: false
 
 **Jump to:** [Physics](#physics) &middot; [Introduction to Astronomy](#introduction-to-astronomy)
 
+📖 These syllabi are companions to the full interactive course materials — browse the [**Jupyter Book →**](/teach/)
+
 ---
 
 ## Physics
+
+[Open the full Physics course →](/teach/physics.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
@@ -53,6 +57,8 @@ carbonads: false
 ---
 
 ## Introduction to Astronomy
+
+[Open the full Astronomy course →](/teach/astronomy.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
@@ -220,6 +226,8 @@ carbonads: false
 
 ## Astronomical Observation and Data Analysis
 
+[Open the full Data Analysis course →](/teach/observation_data_analysis.html)
+
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
  
@@ -320,6 +328,8 @@ carbonads: false
 
 ## Space & Earth Science
 
+[Open the full Space & Earth Science course →](/teach/space_earth_science.html)
+
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
 
@@ -341,6 +351,8 @@ carbonads: false
 ---
 
 ## Statistics & Algorithms
+
+[Open the full Statistics & Algorithms course →](/teach/statistics_algorithms.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
@@ -442,6 +454,8 @@ carbonads: false
 ---
 
 ## Philosophy of Teaching Science
+
+[Open the full Philosophy course →](/teach/philosophy_teaching.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
