@@ -20,6 +20,7 @@ baseurl: ""
 
 # List of links in the navigation bar
 navbar-links:
+  cv: "cv"
   research: "research"
   publications: "publications"
   teaching : "teaching"
