@@ -242,4 +242,4 @@ In my own case, had I continued to be unsuccessful in entrance exams, my scholar
 
 ---
 
-*Have a question not covered here? [Send me a message](/aboutme#contact).*
+*Have a question not covered here? [Send me a message](/#contact).*

@@ -3,6 +3,8 @@ _site
 .sass-cache
 .vagrant
 *.ipynb_checkpoints/
+.bundle
+vendor
 
 # general
 .DS_Store
