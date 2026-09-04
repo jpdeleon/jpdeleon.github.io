@@ -8,7 +8,7 @@ carbonads: false
 
 **Jump to:** [Physics](#physics) &middot; [Introduction to Astronomy](#introduction-to-astronomy)
 
-📖 These syllabi are companions to the full interactive course materials — browse the [**Jupyter Book →**](/teach/)
+📖 These syllabi are a quick-reference snapshot of each course's topics and reading list. For the live, up-to-date interactive materials, browse the [**Jupyter Book →**](/teach/)
 
 ---
 

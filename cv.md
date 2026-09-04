@@ -129,7 +129,7 @@ See the [Publications page](/publications/) for selected first-author and co-aut
 
 **2021/3:** Philippine Embassy in Japan Medal for Distinguished Filipino Graduates
 
-**2018/4–2021/3:** MEXT PhD Scholarship, Ministry of Education, Culture, Sports, Science and Technology (JPY 8.4M)
+**2018/4–2021/3:** MEXT PhD Scholarship, Ministry of Education, Culture, Sports, Science and Technology (JPY 8.4M) — see my [guide to applying](/guide/) for this scholarship
 
 **2016/4–2018/3:** MEXT MSc Scholarship (JPY 5.6M)
 
