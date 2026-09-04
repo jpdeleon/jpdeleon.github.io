@@ -5,6 +5,7 @@ _site
 *.ipynb_checkpoints/
 .bundle
 vendor
+TODO.txt
 
 # general
 .DS_Store
