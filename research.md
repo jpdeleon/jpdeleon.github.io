@@ -7,11 +7,24 @@ carbonads: false
 
 # Research theme
 
-I conduct research on exoplanets which are planets found outside our Solar system. My research aims to deepen our understanding of planets in the Solar system, especially Earth, by studying the properties of diverse planetary systems in the Universe. During my PhD, I led and supported various international projects that focused on discovering and characterizing planets with various sizes and ages, revealing valuable information about their diversity, formation, and evolution. This research resulted in three first-author and [60+](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en) other high-impact publications in scientific journals. Here is a summary of my past research.
+I conduct research on exoplanets which are planets found outside our Solar system. My research aims to deepen our understanding of planets in the Solar system, especially Earth, by studying the properties of diverse planetary systems in the Universe. During my PhD, I led and supported various international projects that focused on discovering and characterizing planets with various sizes and ages, revealing valuable information about their diversity, formation, and evolution. This research resulted in three first-author and [60+](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en) other high-impact publications in scientific journals.
+
+## Present research
+
+Currently, I lead our research laboratory’s efforts in discovering young transiting exoplanets using the analysis pipeline I developed, and characterizing them in detail using a suite of state-of-the-art instruments like MuSCAT. MuSCAT is a high precision simultaneous multi-band imager which I helped build and operate remotely across 4 continents in the past seven years. In fact, we just commissioned [MuSCAT4](https://lco.global/observatory/instruments/muscat/) in Siding Spring Observatory in October 2023. The MuSCAT series project is part of a large multinational program called [TESS Follow-up Observing Program](https://tess.mit.edu/followup/) (TFOP) where our team provides time series photometry data taken using MuSCATs and other instruments in the Las Cumbres Observatory (LCO) network to validate planetary candidates found by the TESS telescope. In this project, my role in our laboratory is to develop and maintain our analysis softwares to deliver fresh data products (mainly taken with [MuSCAT2](https://research.iac.es/OOCC/iac-managed-telescopes/telescopio-carlos-sanchez/muscat2/)) to the exoplanet research community almost on a weekly basis.
+
+## Projects (work in progress)
+* Searching for transiting planets in (open) [star clusters](https://jpdeleon.github.io/toi-viz/) and young moving groups using [quicklook](https://github.com/jpdeleon/quicklook)
+* Detecting [Transit Timing Variations](https://github.com/jpdeleon/young_ttvs) (TTVs) in young multi-planet systems
+* Discovery and mass confirmation of a rare short-period gas giant planet transiting a wide M dwarf binary (de Leon et al., in prep)
+
+---
 
 ## Past research
 
-   1. Discovered 37 new exoplanets using the Kepler telescope. The Kepler/K2 space telescope have successfully identified thousands of planet candidates, but many more await to be validated as planets. My work contributed to the mission's planet yield by discovering and validating new exoplanets using data from the K2 mission. I employed a novel approach by combining data from multiple observation campaigns to uncover otherwise hidden planet signals and precisely measure their properties. Notably, I discovered the exoplanet with the longest known orbital period observed by K2 ([de Leon et al., 2021](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en); See also Fig. 1). Together with related studies, our research group has confirmed a total of 156 exoplanets smaller than Jupiter, including the [largest exoplanet haul for Japan](https://www.u-tokyo.ac.jp/focus/en/press/z0508_00003.html). These findings enhance our understanding of the diversity of exoplanetary systems and support future studies.
+Here is a summary of my past research.
+
+   1. Discovered **37 new exoplanets** using the Kepler telescope. The Kepler/K2 space telescope have successfully identified thousands of planet candidates, but many more await to be validated as planets. My work contributed to the mission's planet yield by discovering and validating new exoplanets using data from the K2 mission. I employed a novel approach by combining data from multiple observation campaigns to uncover otherwise hidden planet signals and precisely measure their properties. Notably, I discovered the exoplanet with the longest known orbital period observed by K2 ([de Leon et al., 2021](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en); See also Fig. 1). Together with related studies, our research group has confirmed a total of **156 exoplanets** smaller than Jupiter, including the [largest exoplanet haul for Japan](https://www.u-tokyo.ac.jp/focus/en/press/z0508_00003.html). These findings enhance our understanding of the diversity of exoplanetary systems and support future studies.
 
 <figure style="float: right; margin-top: 10px;">
    <img style="width: 100%" src="https://www.github.com/jpdeleon/jpdeleon.github.io/raw/master/img/research/planets_k2.png">
@@ -36,12 +49,3 @@ I conduct research on exoplanets which are planets found outside our Solar syste
    <figcaption>Fig. 3. Polarized intensity image in log-scale overlaid with polarization vector map of what resembles a tail structure associated with SU Aur in de Leon et al. (2015). The region 0.
 15" (~20 AU) around the star is masked to emphasize only the disk morphology </figcaption>
 </figure>
-
-## Present research
-
-Currently, I lead our research laboratory’s efforts in discovering young transiting exoplanets using the analysis pipeline I developed, and characterizing them in detail using a suite of state-of-the-art instruments like MuSCAT. MuSCAT is a high precision simultaneous multi-band imager which I helped build and operate remotely across 4 continents in the past seven years. In fact, we just commissioned [MuSCAT4](https://lco.global/observatory/instruments/muscat/) in Siding Spring Observatory in October 2023. The MuSCAT series project is part of a large multinational program called [TESS Follow-up Observing Program](https://tess.mit.edu/followup/) (TFOP) where our team provides time series photometry data taken using MuSCATs and other instruments in the Las Cumbres Observatory (LCO) network to validate planetary candidates found by the TESS telescope. In this project, my role in our laboratory is to develop and maintain our analysis softwares to deliver fresh data products (mainly taken with [MuSCAT2](https://research.iac.es/OOCC/iac-managed-telescopes/telescopio-carlos-sanchez/muscat2/)) to the exoplanet research community almost on a weekly basis.  
-
-## Projects (work in progress)
-* Searching for transiting planets in (open) [star clusters](https://jpdeleon.github.io/toi-viz/) and young moving groups using [quicklook](https://github.com/jpdeleon/quicklook)
-* Detecting [Transit Timing Variations](https://github.com/jpdeleon/young_ttvs) (TTVs) in young multi-planet systems
-* Discovery and mass confirmation of a rare short-period gas giant planet transiting a wide M dwarf binary (de Leon et al., in prep)

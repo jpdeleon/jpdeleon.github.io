@@ -2,6 +2,38 @@
   font-size: 19px;
 }
 
+.hero-lede {
+  font-size: 20px;
+  line-height: 1.45;
+  color: #4e4a3d;
+  max-width: 600px;
+  margin: 0 0 28px;
+}
+
+.stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  margin: 0 0 34px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(20, 33, 57, 0.1);
+}
+
+.stat-num {
+  display: block;
+  font-size: 30px;
+  font-weight: 700;
+  color: #142139;
+  line-height: 1.1;
+}
+
+.stat-label {
+  display: block;
+  font-size: 13px;
+  color: #8a8474;
+  margin-top: 2px;
+}
+
 .about-text {
   position: relative;
   margin-left: 30px;

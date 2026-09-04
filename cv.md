@@ -8,7 +8,7 @@ carbonads: false
 # Curriculum Vitae
 
 **Jerome Pitogo de Leon, Ph.D.**<br>
-Postdoctoral researcher at The University of Tokyo
+Proj. Asst. Professor at The University of Tokyo
 
 [Download PDF CV](https://raw.githubusercontent.com/jpdeleon/cv/main-pdf/tex/cv_pubs.pdf) &middot;
 [Download PDF Resume](https://raw.githubusercontent.com/jpdeleon/cv/main-pdf/tex/resume.pdf) &middot;
@@ -267,6 +267,8 @@ Resource speaker for Junior High School Career Week, SJASQ, Philippines, Jan 24,
 Guest on a podcast titled "Are We Alone?" (published on [Spotify](https://open.spotify.com/episode/2hfoLrrP6TKyKE7mgu6pju?trackId=7BRD7x5pt8Lqa1eGYC4dzj)), Dec 2025
 
 Resource speaker for Philippine Astronomy Week 2024 led by PAGASA, Philippines, Feb 2024
+
+Guest at Pinoy Scientists "Pathways to Science" ([Aug 2023](https://pinoyscientists.com/feature/2023-and-me-pinoy-scientists-year-in-review/))
 
 Featured by Pinoy Scientists ([Jan 2023](https://www.facebook.com/pinoyscientists/posts/pfbid0Lj83pJZaaU35tdSpz5UKgkAodhBqMzudUjCS7z4UV32zqiqmkQzT7LdtpGTsu7Cql))
 
