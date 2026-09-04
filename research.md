@@ -7,7 +7,7 @@ carbonads: false
 
 # Research theme
 
-I conduct research on exoplanets which are planets found outside our Solar system. My research aims to deepen our understanding of planets in the Solar system, especially Earth, by studying the properties of diverse planetary systems in the Universe. During my PhD, I led and supported various international projects that focused on discovering and characterizing planets with various sizes and ages, revealing valuable information about their diversity, formation, and evolution. This research resulted in three first-author and [60+](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en) other high-impact publications in scientific journals.
+I conduct research on exoplanets which are planets found outside our Solar system. My research aims to deepen our understanding of planets in the Solar system, especially Earth, by studying the properties of diverse planetary systems in the Universe. During my PhD, I led and supported various international projects that focused on discovering and characterizing planets with various sizes and ages, revealing valuable information about their diversity, formation, and evolution. This research contributed to [90 refereed publications](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en), including three as first author, in high-impact scientific journals.
 
 ## Present research
 

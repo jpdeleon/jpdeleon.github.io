@@ -6,7 +6,7 @@ comments: false
 carbonads: false
 ---
 
-*This guide is based on my personal experience as a MEXT scholar and graduate student in Japan. I hope it helps you on your journey.*
+*This guide is based on my personal experience as a MEXT scholar and graduate student in Japan — see the [Awards section of my CV](/cv/#awards) for the scholarships I received. I hope it helps you on your journey.*
 
 **Jump to:**
 [About Scholarships](#about-scholarships) &middot;
