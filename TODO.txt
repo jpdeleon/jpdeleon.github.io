@@ -1,0 +1,62 @@
+TODO — jpdeleon.github.io site assessment
+Assessed 2026-09-04 (astronomer / hiring-manager / web-designer lenses)
+Updated 2026-09-04 — logo finalized + first implementation pass done
+
+PRIORITY 1 — Identity / first impression
+[x] Replace img/avatar-icon.png (was the GitHub Octocat) with new logo: navy circle badge,
+    gold skewed-distribution mark, thin outline on the curve only (not the baseline — an earlier
+    full-outline version read as a shark fin). Source: img/logo.svg.
+[x] Favicon set generated and wired into _includes/head.html: img/favicon.svg (vector),
+    favicon-16.png, favicon-32.png, favicon-180.png (apple-touch-icon). og:image/twitter:image
+    pick this up automatically via site.avatar in _config.yml.
+[x] Homepage stat row added (90 publications / 2,119 citations / 29 h-index / 37 exoplanets)
+    right under the name/subtitle, above the icon-bullet list — index.html + css/aboutme.css.
+[x] Added a one-line hero pitch under the name/subtitle ("Discovering and characterizing
+    transiting exoplanets using space- and ground-based telescopes and advanced data analyses.")
+    — reused verbatim from cv.md's own Overview section rather than inventing new copy.
+[ ] Photo instead of/alongside the logo mark in the navbar avatar — logo replaced the Octocat,
+    but a real photo was never provided; still open if wanted.
+[x] Renamed <div id="feed-me"> to <div id="support-section"> in index.html.
+
+PRIORITY 2 — Content structure
+[x] research.md reordered: "Present research" and "Projects (work in progress)" now lead,
+    "Past research" (the numbered list + figures) moved to the bottom.
+[x] publications.md: added ADS links to the 3 first-author entries (2023, 2021, 2015), reusing
+    the exact URLs already present in cv.md — did not fabricate links for co-authored papers,
+    which have none in the repo yet.
+[x] FIXED (was flagged): the 2023 entry's title/journal were wrong. Verified against ADS/IPAC —
+    the real paper at that bibcode is de Leon et al. 2023, MNRAS 522, 750, "A sub-Neptune
+    transiting the young field star HD 18599 (TOI-179) at 40 pc" (not "TOI-179b: A young hot
+    Neptune in a visual binary system" / not The Astronomical Journal as it previously read).
+    Updated title, journal, and description to match the real record.
+[x] Also verified the 2021 and 2015 entries while checking: 2021 (37 new validated planets in
+    overlapping K2 campaigns, MNRAS) was already exactly correct. The 2015 entry's title was a
+    paraphrase ("Disk structure of the pre-main sequence star SU Aur") rather than the real
+    published title — fixed to "Near-IR High-Resolution Imaging Polarimetry of the SU Aur Disk:
+    Clues for Tidal Tails?" (journal, ApJL, was already correct).
+[x] Homepage jargon unpacked inline ("transit photometry" / "protoplanetary disks" now have a
+    short parenthetical explanation) — index.html.
+[x] Kepler/K2 stat numbers (37, 156) bolded in research.md; also pulled "37" into the new
+    homepage stat row.
+[x] Donate/PayPal/GitHub Sponsors block shrunk from a big H1 section to a single muted line at
+    the bottom of the homepage, below a divider — index.html.
+[skipped] "What I'm looking for next" / collaboration-interest line — asked directly, you said
+    skip for now. Revisit if/when you want to signal something specific.
+
+PRIORITY 3 — Visual design
+[x] Accent palette tied to the new logo: _config.yml link-col/hover-col changed from the
+    default theme blue (#008AFF) to a bronze/gold (#6B5218 / #B98A2E) matching the logo's gold.
+[ ] Full typography/spacing overhaul, hero research-figure image, modernizing past the
+    Bootstrap 3 + jQuery-era look — still deferred. This is a bigger, more open-ended design
+    pass (needs its own direction-setting, not a drop-in fix) and wasn't attempted here.
+
+PRIORITY 4 — Housekeeping
+[~] Checked _includes/gtag.html, gtm_head.html, google_analytics.html, matomo.html — all four
+    are literally empty files already (dead weight but zero runtime cost); left in place since
+    removing them has no functional benefit and touches build includes for no gain.
+[ ] Mobile/responsive behavior at 375px still not explicitly verified in-browser.
+
+VERIFIED
+[x] `bundle exec jekyll build` succeeds after all changes above.
+[x] Spot-checked homepage, /research/, /publications/ locally (jekyll serve) — logo, stat row,
+    reordered research sections, ADS links, and new link color all render correctly.
