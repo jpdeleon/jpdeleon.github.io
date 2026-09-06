@@ -24,7 +24,7 @@ Proj. Asst. Professor at The University of Tokyo
 
 ## Overview
 
-**Research:** Author of 90 refereed publications in exoplanet science with 2,119 total citations and an h-index of 29. Research focuses on the discovery and characterization of transiting exoplanets using space- and ground-based telescopes and advanced data analyses.
+**Research:** Author of 90 refereed publications in exoplanet science with 2,119 total citations and an h-index of 29, contributing to the discovery of 37 exoplanets. Research focuses on the discovery and characterization of transiting exoplanets using space- and ground-based telescopes and advanced data analyses.
 
 **Teaching:** Designed and delivered introductory astronomy courses for undergraduates, five of whom subsequently pursued graduate studies in the Philippines and abroad.
 
