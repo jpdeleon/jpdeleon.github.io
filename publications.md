@@ -5,7 +5,7 @@ comments: false
 carbonads: false
 ---
 
-A full list of my publications is available on [Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en) (60+ papers). Below are selected first-author works.
+A full list of my publications is available on [Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en). Below are selected first-author works.
 
 ---
 

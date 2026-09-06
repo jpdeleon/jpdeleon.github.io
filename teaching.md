@@ -6,15 +6,13 @@ carbonads: false
 ---
 # Syllabi
 
-**Jump to:** [Physics](#physics) &middot; [Introduction to Astronomy](#introduction-to-astronomy)
-
 📖 These syllabi are a quick-reference snapshot of each course's topics and reading list. For the live, up-to-date interactive materials, browse the [**Jupyter Book →**](/teach/)
 
 ---
 
 ## Physics
 
-[Open the full Physics course →](/teach/physics.html)
+Open the full course: [Theoretical Physics →](/teach/physics/theoretical/index.html) &middot; [Applied Physics →](/teach/physics/applied/index.html) &middot; [General Physics →](/teach/physics/general/index.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
@@ -58,7 +56,7 @@ carbonads: false
 
 ## Introduction to Astronomy
 
-[Open the full Astronomy course →](/teach/astronomy.html)
+[Open the full Astronomy course →](/teach/astronomy/index.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
@@ -96,7 +94,7 @@ carbonads: false
       * [Code:  Stellar evolution model/ isochrone grids](https://github.com/timothydmorton/isochrones)
       * [Review:  Origin of binary stars, 2002](https://www.annualreviews.org/doi/full/10.1146/annurev.astro.40.060401.093810)
     * Stellar Atmosphere Models
-      * [Code: ARIADNE](github.com/jvines/astroARIADNE)
+      * [Code: ARIADNE](https://github.com/jvines/astroARIADNE)
     * References
       * [Article:  Size of the Sun](https://ui.adsabs.harvard.edu/abs/2024arXiv240117105F/abstract) 
       * [Review:  Theory of star formation, 2007](https://www.annualreviews.org/doi/full/10.1146/annurev.astro.45.051806.110602)
@@ -143,7 +141,7 @@ carbonads: false
   * **Exoplanets**
     * Detection
       * [Book:  Exoplanet handbook, 2018 (2nd ed.)](https://www.cambridge.org/core/books/exoplanet-handbook/750759E015FDCF469D141F0046198519)
-      * [Book:  Handbook of exoplanets, 2018]([https://link.springer.com/referencework/10.1007/978-3-319-55333-7](http://www.kusastro.kyoto-u.ac.jp/~yamamoto/astro-ph/Handbook.html))
+      * [Book:  Handbook of exoplanets, 2018](https://link.springer.com/referencework/10.1007/978-3-319-55333-7)
     * Statistics
       * [Review:  Exoplanet statistics, 2021](https://www.annualreviews.org/doi/full/10.1146/annurev-astro-112420-020055)
       * [Review:  Exoplanet statistics, 2007](https://www.annualreviews.org/doi/full/10.1146/annurev.astro.45.051806.110529)
@@ -226,7 +224,7 @@ carbonads: false
 
 ## Astronomical Observation and Data Analysis
 
-[Open the full Data Analysis course →](/teach/observation_data_analysis.html)
+[Open the full Data Analysis course →](/teach/observation_data_analysis/index.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
@@ -328,7 +326,7 @@ carbonads: false
 
 ## Space & Earth Science
 
-[Open the full Space & Earth Science course →](/teach/space_earth_science.html)
+[Open the full Space & Earth Science course →](/teach/space_earth_science/index.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
@@ -352,7 +350,7 @@ carbonads: false
 
 ## Statistics & Algorithms
 
-[Open the full Statistics & Algorithms course →](/teach/statistics_algorithms.html)
+[Open the full Statistics & Algorithms course →](/teach/statistics_algorithms/index.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
@@ -455,7 +453,7 @@ carbonads: false
 
 ## Philosophy of Teaching Science
 
-[Open the full Philosophy course →](/teach/philosophy_teaching.html)
+[Open the full Philosophy course →](/teach/philosophy_teaching/index.html)
 
 <details markdown="1">
   <summary markdown="span">▶ Outline</summary>
