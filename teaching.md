@@ -150,6 +150,7 @@ Open the full course: [Theoretical Physics →](/teach/physics/theoretical/index
       * [Article:  Planets that shouldn't exist](https://earthlyuniverse.com/10-planets-shouldnt-exist/)
       * [News articles](https://astrobiology.com/extrasolar-planets)
     * Astrobiology
+      * [Article: Chemical origins of life as we don't know it, 2026](https://arxiv.org/pdf/2611.35030)
       * [Review:  SETI, 2001](https://www.annualreviews.org/doi/full/10.1146/annurev.astro.39.1.511)
       * [Review:  The study of living universe, 2005](https://www.annualreviews.org/doi/full/10.1146/annurev.astro.43.051804.102202)
       * [Review:  Evolution of a habitable planet, 2003](https://www.annualreviews.org/doi/full/10.1146/annurev.astro.41.071601.170049)
