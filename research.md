@@ -53,7 +53,7 @@ I study transiting exoplanets using space- and ground-based observations. My wor
 
 **Result:** The work revealed extended tail structures associated with the disk, motivating investigations of its environment and possible interactions.
 
-[Read de Leon et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...806L..10D/abstract)
+[Read de Leon et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...806L..10D/abstract) · [How the images were processed]({{ '/projects/su-aur-imaging/' | relative_url }})
 
 <figure>
   <img src="{{ '/img/research/su_aur.png' | relative_url }}" alt="High-resolution Subaru observations showing extended structures around the SU Aur disk" loading="lazy">

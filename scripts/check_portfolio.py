@@ -8,6 +8,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 PORTFOLIO_ROUTES = (
     "/", "/research/", "/software/", "/cv/", "/publications/",
     "/projects/quicklook/", "/projects/muscatdb/", "/projects/congress/",
+    "/projects/su-aur-imaging/",
 )
 RESOURCE_ROUTES = ("/teaching/", "/guide/", "/gallery/", "/blog/", "/search/", "/tags/")
 

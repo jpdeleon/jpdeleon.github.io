@@ -47,10 +47,18 @@ I contribute data-driven explainers with BetterGov, including an analysis of the
 [Read the case study]({{ '/projects/congress/' | relative_url }}) · [Read the analysis](https://jpdeleon.github.io/congress/) · [Source code](https://github.com/jpdeleon/congress)
 </section>
 
+<section id="su-aur-imaging" markdown="1">
+## SU Aur imaging pipeline — from raw frames to a published image
+
+I wrote a Python image-reduction pipeline for polarimetric observations from the Subaru Telescope, taking raw detector frames through calibration, distortion correction, alignment, and polarization analysis. The resulting images of the young star SU Aur were published in a first-author paper.
+
+[Read the case study]({{ '/projects/su-aur-imaging/' | relative_url }}) · [Pipeline report (PDF)](https://github.com/jpdeleon/aurigae/blob/main/report.pdf)
+</section>
+
 <section markdown="1">
 ## Additional technical experience
 
-My earlier work includes image-processing software for stitching featureless high-resolution images and automated solar-telescope control and analysis. These projects complement my experience developing pipelines for astronomical images and multi-wavelength time series.
+My earlier work also includes image-processing software for stitching featureless high-resolution images and automated solar-telescope control and analysis. These projects complement my experience developing pipelines for astronomical images and multi-wavelength time series.
 
 [Experience and education]({{ '/cv/' | relative_url }}) · [LinkedIn](https://www.linkedin.com/in/jpdeleonbsap/) · [Contact me]({{ '/#contact' | relative_url }})
 </section>
