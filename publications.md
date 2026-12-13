@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Publications
+subtitle: Selected studies of exoplanets and planet-forming environments.
+meta-description: Selected first-author and collaborative astronomy papers by Jerome de Leon, with links to the original research.
 comments: false
 carbonads: false
 ---
@@ -11,11 +13,6 @@ A full list of my publications is available on [Google Scholar](https://scholar.
 
 ## First-author papers
 
-**Discovery and mass confirmation of a rare short-period gas giant planet transiting a wide M dwarf binary**
-de Leon et al. (in prep)
-
----
-
 **A sub-Neptune transiting the young field star HD 18599 (TOI-179) at 40 pc**
 de Leon et al. (2023) — *Monthly Notices of the Royal Astronomical Society*
 <br>Discovery and validation of a young (~300 Myr) sub-Neptune using TESS, Spitzer, and Gaia data.
@@ -25,7 +22,7 @@ de Leon et al. (2023) — *Monthly Notices of the Royal Astronomical Society*
 
 **37 new validated planets in overlapping K2 campaigns**
 de Leon et al. (2021) — *Monthly Notices of the Royal Astronomical Society*
-<br>Includes the exoplanet with the longest known orbital period observed by K2.
+<br>Combines overlapping observation campaigns to validate and characterize 37 planets.
 [ADS](https://ui.adsabs.harvard.edu/abs/2021MNRAS.508..195D/abstract) &middot; [Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en)
 
 ---
