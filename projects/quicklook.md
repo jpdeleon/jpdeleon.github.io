@@ -28,7 +28,7 @@ Given a target name, the Python pipeline downloads a TESS light curve, removes l
 ### Architecture and technical decisions
 
 - **One command, several interfaces.** A single `quicklook` command (alias `ql`) groups the analysis, result extraction, candidate ranking, and a Flask web interface with a job queue and live progress.
-- **Fast, headless-friendly CLI.** Heavy scientific imports load lazily, so help and argument errors return quickly; the pipeline detects a missing display and can run fully offline with saved outputs.
+- **Fast, headless-friendly CLI.** Heavy scientific imports load lazily, so help and argument errors return quickly; the pipeline detects a missing display and can run headlessly with `--save`. Data retrieval still requires network access.
 - **Swappable detrending.** Detrending uses the wotan library with rotation-aware window tuning, alongside a Gaussian-process mode that fits stellar variability and the transit together.
 - **Graceful hardware fallback.** An optional GPU transit search is used when a CUDA device is available, with automatic fallback to the CPU implementation.
 - **Downstream-friendly results.** Full transit-search results are saved to HDF5 so candidates can be filtered and ranked across many targets.
