@@ -22,6 +22,12 @@ Proj. Asst. Professor at The University of Tokyo
 
 ---
 
+## About
+
+I combine exoplanet research with scientific software development and public engagement. Outside work, I enjoy basketball, cooking, camping, and woodworking.
+
+Explore my [astronomy research]({{ '/research/' | relative_url }}) or [software and data projects]({{ '/software/' | relative_url }}).
+
 ## Overview
 
 **Research:** Author of 90 refereed publications in exoplanet science with 2,119 total citations and an h-index of 29, contributing to the discovery of 37 exoplanets. Research focuses on the discovery and characterization of transiting exoplanets using space- and ground-based telescopes and advanced data analyses.
