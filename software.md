@@ -28,7 +28,7 @@ These skills are relevant to research software engineering, scientific computing
 
 I develop an open-source Python pipeline for searching TESS light curves for transiting planets. It connects data retrieval, detrending, signal detection, and diagnostic figures in a reusable analysis workflow.
 
-[Source code](https://github.com/jpdeleon/quicklook) · [Documentation](https://quicklook.readthedocs.io/en/latest/)
+[Read the case study]({{ '/projects/quicklook/' | relative_url }}) · [Source code](https://github.com/jpdeleon/quicklook) · [Documentation](https://quicklook.readthedocs.io/en/latest/)
 </section>
 
 <section id="muscatdb" markdown="1">
@@ -36,7 +36,7 @@ I develop an open-source Python pipeline for searching TESS light curves for tra
 
 I coordinate observations and maintain analysis workflows for exoplanet follow-up with the MuSCAT instruments. I also develop open-source tools including muscatdb to support research and teaching.
 
-[Source code](https://github.com/muscat-team/muscatdb) · [Research context]({{ '/research/' | relative_url }})
+[Read the case study]({{ '/projects/muscatdb/' | relative_url }}) · [Source code](https://github.com/muscat-team/muscatdb) · [Research context]({{ '/research/' | relative_url }})
 </section>
 
 <section id="congress" markdown="1">
@@ -44,7 +44,7 @@ I coordinate observations and maintain analysis workflows for exoplanet follow-u
 
 I contribute data-driven explainers with BetterGov, including an analysis of the Philippine Congress. The project connects legislative data with reproducible analysis and public-facing explanations.
 
-[Read the analysis](https://jpdeleon.github.io/congress/) · [Source code](https://github.com/jpdeleon/congress)
+[Read the case study]({{ '/projects/congress/' | relative_url }}) · [Read the analysis](https://jpdeleon.github.io/congress/) · [Source code](https://github.com/jpdeleon/congress)
 </section>
 
 <section markdown="1">
