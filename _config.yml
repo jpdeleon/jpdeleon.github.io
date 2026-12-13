@@ -60,7 +60,7 @@ footer-link-col: "#404040"
 # Change all these values or delete the ones you don't want.
 # Important: you must keep the "name" parameter, everything else you can remove
 author:
-  name: jerome de leon
+  name: Jerome de Leon
 
 # Select your active Social Network Links.
 # Uncomment the links you want to show in the footer and add your information to each link.
@@ -151,7 +151,7 @@ date_format: "%B %-d, %Y"
 # --- Don't need to touch anything below here (but you can if you want) --- #
 
 # Output options (more information on Jekyll's site)
-timezone: "Japan/Tokyo"
+timezone: "Asia/Tokyo"
 markdown: kramdown
 highlighter: rouge
 permalink: /:year-:month-:day-:title/
@@ -192,6 +192,10 @@ exclude:
   - README.md
   - Vagrantfile
   - vendor
+  - scripts
+  - docs
+  - notebooks
+  - img/projects/README.md
 
 # prose.io config
 prose:
