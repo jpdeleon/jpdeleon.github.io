@@ -1,91 +1,56 @@
 ---
-layout: page
+layout: portfolio
 title: Jerome de Leon
-subtitle: Astronomer
-css: "/css/aboutme.css"
-use-site-title: true
+subtitle: Astronomer · Scientific software developer
+eyebrow: Research / Software / Data
+meta-description: Jerome de Leon discovers exoplanets, develops scientific software, and creates reproducible data analyses.
 ---
-
-<div id="aboutme-section">
-
-<p class="hero-lede">Discovering and characterizing transiting exoplanets using space- and ground-based telescopes and advanced data analyses.</p>
-
-<p class="about-text">
-<span class="fa fa-briefcase about-icon"></span>
-Proj. Asst. Professor at <a href="https://www.s.u-tokyo.ac.jp/en/" target="_blank">The University of Tokyo</a>.
-</p>
-
-<p class="about-text">
-<span class="fa fa-search about-icon"></span>
-Research interests include young exoplanets, transit photometry (measuring the dip in starlight as a planet passes in front of its star), stellar clusters, protoplanetary disks (the gas and dust disks where planets form), and open-source astronomy software.
-</p>
-
-<p class="about-text">
-<span class="fa fa-graduation-cap about-icon"></span>
-Received a Ph.D. in Astronomy from the University of Tokyo under the supervision of
-<a href="https://www.s.u-tokyo.ac.jp/en/people/tamura_motohide/" target="_blank">Prof. Motohide Tamura</a>.
-</p>
-
-<p class="about-text">
-<span class="fa fa-code about-icon"></span>
-Develop open-source tools for research and teaching, including
-<a href="https://github.com/jpdeleon/quicklook" target="_blank">quicklook</a> and <a href="https://muscat-team.github.io/muscatdb">muscatdb</a>.
-</p>
-
-<p class="about-text">
-<span class="fa fa-heart about-icon"></span>
-Enjoy basketball, cooking, camping, and woodworking.
-</p>
-
-<p class="about-text">
-<span class="fa fa-bullhorn about-icon"></span>
-Delivered invited talks for academic and public audiences, and founded an
-<a href="https://www.facebook.com/groups/filastrocomm" target="_blank">astronomy community initiative</a>
-to promote public engagement in astronomy.
-</p>
-
-<p class="about-text">
-<span class="fa fa-users about-icon"></span>
-Contribute data-driven explainers with
-<a href="https://bettergov.ph/" target="_blank">BetterGov</a>, including this
-<a href="https://jpdeleon.github.io/congress" target="_blank">analysis of the Philippine Congress</a>.
-</p>
-
-<p class="about-text">
-<span class="fa fa-globe about-icon"></span>
-View my <a href="/cv/">CV</a> or
-<a href="https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en" target="_blank">Google Scholar profile</a>.
-</p>
-
+<p class="portfolio-lede">I discover and characterize exoplanets, build software for complex data analysis, and create tools that make research and public data easier to explore.</p>
+<div class="portfolio-actions">
+  <a class="portfolio-button" href="{{ '/research/' | relative_url }}">Explore astronomy research →</a>
+  <a class="portfolio-button secondary" href="{{ '/software/' | relative_url }}">Explore software &amp; data →</a>
 </div>
-
-<div id="contactme-section">
-<h1 id="contact">Contact</h1>
-
-<p>You can <a href="mailto:jpdeleon.bsap@gmail.com">email me</a> or find me on <a href="https://github.com/jpdeleon">GitHub</a> or <a href="https://www.linkedin.com/in/jpdeleonbsap">LinkedIn</a> if you want to get in touch.</p>
-
-<form action="https://formspree.io/jpdeleon.bsap@gmail.com" method="POST" class="form" id="contact-form">
-  <p>You can also send me a quick message using the form below:</p>
-  <div class="row">
-    <div class="col-xs-6">
-      <input type="email" name="_replyto" class="form-control input-lg" placeholder="Email" title="Email">
-    </div>
-    <div class="col-xs-6">
-      <input type="text" name="name" class="form-control input-lg" placeholder="Name" title="Name">
-    </div>
+<section aria-labelledby="selected-work">
+  <h2 id="selected-work">Selected work</h2>
+  <div class="portfolio-grid">
+    <article class="portfolio-card">
+      <img class="project-image" src="{{ '/img/research/planets_k2.png' | relative_url }}" alt="Planet radii and orbital periods for the K2 discovery sample" width="800" height="500">
+      <p class="eyebrow">Exoplanet research</p>
+      <h3>Finding planets in archival observations</h3>
+      <p>I led the analysis and validation of 37 planets in overlapping K2 campaigns, combining observations to uncover and characterize planetary signals.</p>
+      <a href="{{ '/research/#discoveries' | relative_url }}">Explore the discoveries →</a>
+    </article>
+    <article class="portfolio-card">
+      <p class="eyebrow">Python / Signal processing</p>
+      <h3>quicklook</h3>
+      <p>I develop a reusable pipeline that retrieves TESS light curves, searches for transiting planets, and produces diagnostic figures for candidate review.</p>
+      <a href="{{ '/software/#quicklook' | relative_url }}">Explore the pipeline →</a>
+    </article>
+    <article class="portfolio-card">
+      <p class="eyebrow">Observing / Scientific workflows</p>
+      <h3>MuSCAT &amp; muscatdb</h3>
+      <p>I coordinate observations and maintain analysis workflows for collaborative exoplanet follow-up with the MuSCAT instruments.</p>
+      <a href="{{ '/software/#muscatdb' | relative_url }}">Explore the workflows →</a>
+    </article>
+    <article class="portfolio-card">
+      <p class="eyebrow">Civic data / Reproducible analysis</p>
+      <h3>Philippine Congress analysis</h3>
+      <p>I contribute data-driven explainers with BetterGov, connecting public legislative data with analyses readers can inspect and explore.</p>
+      <a href="{{ '/software/#congress' | relative_url }}">Explore the analysis →</a>
+    </article>
   </div>
-  <input type="hidden" name="_subject" value="New submission from jpdeleon.github.io">
-  <textarea type="text" name="content" class="form-control input-lg" placeholder="Message" title="Message" required="required" rows="3"></textarea>
-  <input type="text" name="_gotcha" style="display:none">
-  <input type="hidden" name="_next" value="?message=Message sent" />
-
-  <button type="submit" class="btn btn-lg btn-primary">Submit</button>
-</form>
-
-</div>
-
-<br/>
-
-<div id="support-section" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(20,33,57,0.1); font-size: 14px; color: #8a8474;">
-  <p>Support my outreach and open-source work via <a href="https://www.paypal.com/paypalme/jpdeleonbsap">PayPal</a> or <a href="https://github.com/sponsors/jpdeleon">GitHub Sponsors</a>.</p>
-</div>
+</section>
+<section class="portfolio-band" aria-labelledby="about">
+  <h2 id="about">Research experience. Practical tools.</h2>
+  <p>I am a Project Assistant Professor at the University of Tokyo, where I also earned my PhD in Astronomy. My work connects observations, statistical modeling, software development, and international collaboration.</p>
+  <ul class="text-link-list">
+    <li><a href="https://raw.githubusercontent.com/jpdeleon/cv/main-pdf/tex/cv_pubs.pdf">Academic CV (PDF)</a></li>
+    <li><a href="https://raw.githubusercontent.com/jpdeleon/cv/main-pdf/tex/resume.pdf">Industry résumé (PDF)</a></li>
+    <li><a href="{{ '/cv/' | relative_url }}">Experience &amp; background</a></li>
+    <li><a href="https://github.com/jpdeleon">GitHub</a></li>
+  </ul>
+</section>
+<section aria-labelledby="contact">
+  <h2 id="contact">Get in touch</h2>
+  <p>For research collaborations and opportunities in scientific software and data analysis, <a href="mailto:jpdeleon.bsap@gmail.com">email me</a> or connect on <a href="https://www.linkedin.com/in/jpdeleonbsap/">LinkedIn</a>.</p>
+</section>
