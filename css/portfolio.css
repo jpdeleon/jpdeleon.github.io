@@ -7,7 +7,7 @@
 .portfolio p, .portfolio li { font-size: 17px; line-height: 1.75; }
 .portfolio .portfolio-lede { font-size: 22px; line-height: 1.6; max-width: 780px; }
 .portfolio .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: 13px; font-weight: 700; color: #526279; margin: 0 0 12px; }
-.portfolio section { margin: 0 0 52px; scroll-margin-top: 110px; }
+.portfolio section { margin: 0 0 52px; }
 .portfolio a { text-decoration: underline; text-underline-offset: 3px; }
 .portfolio-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
 .portfolio a.portfolio-button { display: inline-flex; align-items: center; padding: 12px 18px; border: 1px solid #203d58; border-radius: 6px; background: #203d58; color: #fff; font-size: 16px; font-weight: 600; text-decoration: none; }
@@ -37,8 +37,6 @@ html { scroll-padding-top: 110px; }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 3px solid #175f9e; outline-offset: 4px; }
 .skip-link { position: fixed; top: 10px; left: 15px; transform: translateY(-200%); z-index: 2000; padding: 12px 18px; background: #142139; color: #fff; }
 .skip-link:focus { transform: translateY(0); color: #fff; }
-.portfolio { scroll-margin-top: 0; }
-.portfolio #contact { scroll-margin-top: 110px; }
 .portfolio a:hover { color: #57420f; }
 .portfolio a.portfolio-button:hover { color: #fff; }
 .portfolio a.portfolio-button.secondary:hover { color: #203d58; background: #eef3f7; }
