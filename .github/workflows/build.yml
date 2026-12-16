@@ -1,0 +1,24 @@
+# Builds the site on every pull request and push, so a broken page fails here
+# instead of on the live site. Deployment is still done by GitHub Pages from master.
+name: build
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  jekyll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - run: bundle exec jekyll build --strict_front_matter
+        env:
+          JEKYLL_ENV: production
