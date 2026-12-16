@@ -1,0 +1,31 @@
+# Daily sync of _data/pubs.json from github.com/jpdeleon/cv, whose own workflow
+# refreshes it from NASA ADS. Rendered on /publications/.
+name: publications
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # after the cv repo's 00:00 UTC update
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pubs.json from the cv repo
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/jpdeleon/cv/main/data/pubs.json -o /tmp/pubs.json
+          # Refuse anything that is not a non-empty JSON list of papers, keeping the old file.
+          python3 -c "import json,sys; d=json.load(open('/tmp/pubs.json')); sys.exit(0 if isinstance(d,list) and d and 'title' in d[0] else 'bad pubs.json')"
+          cp /tmp/pubs.json _data/pubs.json
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- _data/pubs.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/pubs.json
+          git commit -m "chore: sync publications from cv repo"
+          git push
