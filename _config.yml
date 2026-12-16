@@ -24,6 +24,8 @@ navbar-links:
   research: "research"
   publications: "publications"
   teaching : "teaching"
+  projects: "projects"
+  talks: "talks"
   gallery: "gallery"
   guide: "guide"
   blog: "blog"
@@ -35,6 +37,9 @@ navbar-links:
 # Image to show in the navigation bar - image must be a square (width = height)
 # Remove this parameter if you don't want an image in the navbar
 avatar: "/img/avatar-icon.png"
+
+# Default 1200x630 image for link previews (pages can override with share-img)
+share-img: "/img/social-card.png"
 
 # If you want to have an image logo in the top-left corner instead of the title text,
 # then specify the following parameter
@@ -198,6 +203,9 @@ exclude:
   - README.md
   - Vagrantfile
   - vendor
+  - notebooks
+  - CLAUDE.local.md
+  - .ruby-version
 
 # prose.io config
 prose:
