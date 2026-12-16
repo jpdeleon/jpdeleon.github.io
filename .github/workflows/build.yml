@@ -19,6 +19,8 @@ jobs:
         with:
           ruby-version: "3.3"
           bundler-cache: true
+      - run: python3 scripts/check_publications.py _data/pubs.json
       - run: bundle exec jekyll build --strict_front_matter
         env:
           JEKYLL_ENV: production
+      - run: python3 scripts/check_portfolio.py _site

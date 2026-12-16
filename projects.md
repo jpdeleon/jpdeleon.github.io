@@ -5,9 +5,11 @@ subtitle: Research software and side projects
 comments: false
 ---
 
-# Research software
+## Research software
 
-## quicklook: finding planets in TESS light curves
+Read the case studies for [quicklook](/projects/quicklook/) and [muscatdb](/projects/muscatdb/).
+
+### quicklook: finding planets in TESS light curves
 
 **Problem:** checking whether a star hosts a transiting planet means downloading its light curve, removing stellar variability, and searching for periodic dips, which is slow to do by hand for thousands of targets.
 
@@ -17,7 +19,7 @@ comments: false
 
 ---
 
-## muscatdb: from telescope to transit fit
+### muscatdb: from telescope to transit fit
 
 **Problem:** the MuSCAT cameras on telescopes in Japan, Spain, Hawaii and Australia produce multi-band light curves around the clock, and scheduling, reducing and fitting them by hand does not scale.
 
@@ -27,10 +29,10 @@ comments: false
 
 ---
 
-# Side projects
+## Side projects
 
 
-## Tulay Pinoy: construction, from space
+### Tulay Pinoy: construction, from space
 
 <a href="https://jpdeleon.github.io/ghostwatch/map/" target="_blank">
   <img src="https://jpdeleon.github.io/ghostwatch/opengraph-image.png" alt="Tulay Pinoy map preview: completed DPWH projects in the Philippines checked against Sentinel-2 satellite imagery" width="1200" height="630" loading="lazy" style="width:100%;height:auto">
@@ -42,7 +44,7 @@ Completed DPWH (public works) projects across the Philippines, mapped from the p
 
 ---
 
-## fastquant: algorithmic trading
+### fastquant: algorithmic trading
 
 [fastquant](https://github.com/enzoampil/fastquant) lets you backtest and optimize trading strategies in a few lines of Python. I am a core contributor, with 90 commits and more than 20 merged pull requests, including:
 

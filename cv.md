@@ -1,11 +1,11 @@
 ---
 layout: page
 title: CV
+subtitle: Astronomy research, scientific software, teaching, and collaboration.
+meta-description: Jerome de Leon’s experience, education, research contributions, and academic CV and industry résumé downloads.
 comments: false
 carbonads: false
 ---
-
-# Curriculum Vitae
 
 **Jerome Pitogo de Leon, Ph.D.**<br>
 Proj. Asst. Professor at The University of Tokyo
@@ -22,9 +22,15 @@ Proj. Asst. Professor at The University of Tokyo
 
 ---
 
+## About
+
+I combine exoplanet research with scientific software development and public engagement. Outside work, I enjoy basketball, cooking, camping, and woodworking.
+
+Explore my [astronomy research]({{ '/research/' | relative_url }}) or [software and data projects]({{ '/software/' | relative_url }}).
+
 ## Overview
 
-**Research:** Author of 90 refereed publications in exoplanet science with 2,119 total citations and an h-index of 29, contributing to the discovery of 37 exoplanets. Research focuses on the discovery and characterization of transiting exoplanets using space- and ground-based telescopes and advanced data analyses.
+**Research:** Led the validation of 37 planets in overlapping K2 campaigns and studies of young planetary systems and planet-forming disks. Research combines space- and ground-based observations with statistical analysis and scientific software.
 
 **Teaching:** Designed and delivered introductory astronomy courses for undergraduates, five of whom subsequently pursued graduate studies in the Philippines and abroad.
 
@@ -114,7 +120,7 @@ Developed an image-processing pipeline to analyze high-resolution images of a yo
 
 ## Publications
 
-refereed: 90 &middot; first author: 3 &middot; citations: 2,119 &middot; h-index: 29
+For current publication and citation information, visit [Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en). Selected first-author studies cover K2 planet validation, the young TOI-179 system, and the SU Aur disk.
 
 See the [Publications page](/publications/) for selected first-author and co-authored papers, the [full list on Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en), or download the [PDF CV](https://raw.githubusercontent.com/jpdeleon/cv/main-pdf/tex/cv_pubs.pdf) for the complete, referee-formatted list.
 

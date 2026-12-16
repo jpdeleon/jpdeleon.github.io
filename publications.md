@@ -2,20 +2,17 @@
 layout: page
 css: "/css/publications.css"
 title: Publications
+subtitle: Selected studies of exoplanets and planet-forming environments.
+meta-description: Selected first-author and collaborative astronomy papers by Jerome de Leon, with links to the original research.
 comments: false
 carbonads: false
 ---
 
-Below are selected first-author works, followed by my complete list from [NASA ADS](https://ui.adsabs.harvard.edu/), updated daily. See also [Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en).
+Below are selected first-author works, followed by an automatically updated list from [NASA ADS](https://ui.adsabs.harvard.edu/). See also [Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en).
 
 ---
 
 ## First-author papers
-
-**Discovery and mass confirmation of a rare short-period gas giant planet transiting a wide M dwarf binary**
-de Leon et al. (in prep)
-
----
 
 <img class="pub-thumb" src="/img/research/planets_tess.webp" alt="Young planets from K2 and TESS, including TOI-179b" width="160" height="149" loading="lazy">
 
@@ -30,8 +27,8 @@ de Leon et al. (2023) — *Monthly Notices of the Royal Astronomical Society*
 
 **37 new validated planets in overlapping K2 campaigns**
 de Leon et al. (2021) — *Monthly Notices of the Royal Astronomical Society*
-<br>Includes the exoplanet with the longest known orbital period observed by K2.
-[ADS](https://ui.adsabs.harvard.edu/abs/2021MNRAS.508..195D/abstract)
+<br>Combines overlapping observation campaigns to validate and characterize 37 planets.
+[ADS](https://ui.adsabs.harvard.edu/abs/2021MNRAS.508..195D/abstract) &middot; [Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en)
 
 ---
 
@@ -55,7 +52,8 @@ de Leon et al. (2015) — *The Astrophysical Journal Letters*
 
 Full list: [Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en)
 
-{% assign pubs = site.data.pubs %}
+{% comment %}The Iapetus abstract credits Julia de Leon.{% endcomment %}
+{% assign pubs = site.data.pubs | where_exp: "paper", "paper.url != 'https://ui.adsabs.harvard.edu/abs/2022eas..conf.2049T'" %}
 {% if pubs %}
 {% assign total_citations = 0 %}{% assign first_count = 0 %}
 {% for p in pubs %}{% assign total_citations = total_citations | plus: p.citations %}{% assign lead = p.authors.first | downcase %}{% if lead contains "de leon" %}{% assign first_count = first_count | plus: 1 %}{% endif %}{% endfor %}
@@ -69,9 +67,9 @@ Full list: [Google Scholar](https://scholar.google.com/citations?user=_Z8ialwAAA
 {% for p in pubs %}
   {% assign lead = p.authors.first | downcase %}
   <li{% if lead contains "de leon" %} class="pub-first"{% endif %}>
-    <span class="pub-title">{{ p.title }}</span>
-    <span class="pub-meta">{{ p.authors.first | split: "," | first }}{% if p.authors.size == 2 %} &amp; {{ p.authors.last | split: "," | first }}{% elsif p.authors.size > 2 %} et al.{% endif %} ({{ p.year }}), <em>{{ p.pub }}</em>{% if p.citations > 0 %} &middot; {{ p.citations }} citation{% if p.citations != 1 %}s{% endif %}{% endif %}</span>
-    <span class="pub-links"><a href="{{ p.url }}">ADS</a>{% if p.arxiv %} &middot; <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif %}{% if p.doi %} &middot; <a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}</span>
+    <span class="pub-title">{{ p.title | escape }}</span>
+    <span class="pub-meta">{{ p.authors.first | split: "," | first | escape }}{% if p.authors.size == 2 %} &amp; {{ p.authors.last | split: "," | first | escape }}{% elsif p.authors.size > 2 %} et al.{% endif %} ({{ p.year | escape }}), <em>{{ p.pub | escape }}</em>{% if p.citations > 0 %} &middot; {{ p.citations }} citation{% if p.citations != 1 %}s{% endif %}{% endif %}</span>
+    <span class="pub-links"><a href="{{ p.url | escape }}">ADS</a>{% if p.arxiv %} &middot; <a href="https://arxiv.org/abs/{{ p.arxiv | escape }}">arXiv</a>{% endif %}{% if p.doi %} &middot; <a href="https://doi.org/{{ p.doi | escape }}">DOI</a>{% endif %}</span>
   </li>
 {% endfor %}
 </ol>

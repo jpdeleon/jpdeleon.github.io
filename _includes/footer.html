@@ -2,6 +2,13 @@
   <div class="container beautiful-jekyll-footer">
     <div class="row">
       <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <nav class="footer-resources" aria-label="Resources">
+          <a href="{{ '/teaching/' | relative_url }}">Teaching</a>
+          <a href="{{ '/guide/' | relative_url }}">Scholarship guide</a>
+          <a href="{{ '/gallery/' | relative_url }}">Gallery</a>
+          <a href="{{ '/blog/' | relative_url }}">Blog</a>
+          <a href="{{ '/search/' | relative_url }}">Search</a>
+        </nav>
         <ul class="list-inline text-center footer-links">
           {%- for link in site.social-network-links -%}
             {%- assign curkey = link[0] -%}
@@ -24,6 +31,7 @@
             </li>
           {%- endfor -%}
         </ul>
+      <p class="text-center">Support my outreach and open-source work via <a href="https://github.com/sponsors/jpdeleon">GitHub Sponsors</a> or <a href="https://www.paypal.com/paypalme/jpdeleonbsap">PayPal</a>.</p>
       <p class="copyright text-muted">
       {{ site.author.name }}
       &nbsp;&bull;&nbsp;

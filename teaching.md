@@ -150,6 +150,7 @@ Open the full course: [Theoretical Physics →](/teach/physics/theoretical/index
       * [Article:  Planets that shouldn't exist](https://earthlyuniverse.com/10-planets-shouldnt-exist/)
       * [News articles](https://astrobiology.com/extrasolar-planets)
     * Astrobiology
+      * [Article: Chemical origins of life as we don't know it, 2026](https://arxiv.org/pdf/2611.35030)
       * [Review:  SETI, 2001](https://www.annualreviews.org/doi/full/10.1146/annurev.astro.39.1.511)
       * [Review:  The study of living universe, 2005](https://www.annualreviews.org/doi/full/10.1146/annurev.astro.43.051804.102202)
       * [Review:  Evolution of a habitable planet, 2003](https://www.annualreviews.org/doi/full/10.1146/annurev.astro.41.071601.170049)
@@ -433,8 +434,9 @@ Open the full course: [Theoretical Physics →](/teach/physics/theoretical/index
       * [Differential Equations](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6)
   
   **References**
+  * [Web course: StatML](https://github.com/tingyuansen/statml)
   * [Web course: Neuromatch](https://neuromatch.io/open-education-resources/)
-  * [Web course: Computation astrophysics](https://zingale.github.io/computational_astrophysics/intro.html)
+  * [Web course: Computational astrophysics](https://zingale.github.io/computational_astrophysics/intro.html)
   * [Web course: Practical statistics](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/video_galleries/lecture-videos/)
   * [Lecture series: Statistics & Machine Learning in Astronomy](https://www.youtube.com/playlist?list=PLo4wAAMJnA1wDQ2ZmTJCaBYdrXqBWUwT5)
   * [Lecture series: Fundamentals of statistics](https://www.youtube.com/playlist?list=PLUl4u3cNGP61ATaGTFcSp7bhogloD2wHP)
