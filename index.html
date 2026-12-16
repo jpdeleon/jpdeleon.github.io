@@ -3,10 +3,23 @@ layout: page
 title: Jerome de Leon
 subtitle: Astronomer
 css: "/css/aboutme.css"
+js:
+  - "/js/globe/d3.v5.min.js"
+  - "/js/globe/topojson.v3.min.js"
+  - "/js/globe/globe.js"
 use-site-title: true
 ---
 
 <div id="aboutme-section">
+
+<figure class="globe-figure">
+  <div id="globe-container" data-topo="/js/globe/world-110m.v1.json"></div>
+  <figcaption>
+    I analyze light curves from the <a href="https://muscat-team.github.io/muscatdb" target="_blank">MuSCAT</a> cameras on a global telescope network, which together can follow a target around the clock.
+    <span class="globe-legend"><span class="globe-key globe-key-night"></span>night now, can observe</span>
+    <span class="globe-legend"><span class="globe-key globe-key-day"></span>daytime</span>
+  </figcaption>
+</figure>
 
 <p class="hero-lede">Discovering and characterizing transiting exoplanets using space- and ground-based telescopes and advanced data analyses.</p>
 
@@ -52,6 +65,12 @@ Contribute data-driven explainers with
 </p>
 
 <p class="about-text">
+<span class="fa fa-satellite about-icon"></span>
+Build <a href="https://jpdeleon.github.io/ghostwatch/map/" target="_blank">Tulay Pinoy</a>, which checks public works from space, and contribute to
+<a href="https://github.com/enzoampil/fastquant" target="_blank">fastquant</a>, an algorithmic trading backtester. See all <a href="/projects/">projects</a>.
+</p>
+
+<p class="about-text">
 <span class="fa fa-globe about-icon"></span>
 View my <a href="/cv/">CV</a> or
 <a href="https://scholar.google.com/citations?user=_Z8ialwAAAAJ&hl=en" target="_blank">Google Scholar profile</a>.
@@ -59,28 +78,33 @@ View my <a href="/cv/">CV</a> or
 
 </div>
 
+<section class="science-strip" aria-labelledby="science-heading">
+  <h2 id="science-heading">Selected results</h2>
+  <div class="science-grid">
+    <a class="science-card" href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.522..750D/abstract">
+      <img src="/img/research/planets_tess.webp" width="1200" height="1117" loading="lazy" alt="Planet radius versus orbital period for known young planets, highlighting TOI-179b">
+      <span class="science-tag">TESS &middot; 2023</span>
+      <span class="science-title">A young sub-Neptune with a measured mass, TOI-179b</span>
+    </a>
+    <a class="science-card" href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.508..195D/abstract">
+      <img src="/img/research/planets_k2.webp" width="1200" height="1125" loading="lazy" alt="Planet radius versus orbital period for K2 planets, with 37 new planets highlighted">
+      <span class="science-tag">K2 &middot; 2021</span>
+      <span class="science-title">37 new planets in overlapping K2 campaigns</span>
+    </a>
+    <a class="science-card" href="https://ui.adsabs.harvard.edu/abs/2015ApJ...806L..10D/abstract">
+      <img src="/img/research/su_aur.webp" width="850" height="435" loading="lazy" alt="Subaru polarized-intensity image of the SU Aur disk showing a tail-like structure">
+      <span class="science-tag">Subaru &middot; 2015</span>
+      <span class="science-title">Tidal-tail structures in the SU Aur disk</span>
+    </a>
+  </div>
+  <p class="science-more"><a href="/research/">More about my research &rarr;</a></p>
+</section>
+
 <div id="contactme-section">
 <h1 id="contact">Contact</h1>
 
 <p>You can <a href="mailto:jpdeleon.bsap@gmail.com">email me</a> or find me on <a href="https://github.com/jpdeleon">GitHub</a> or <a href="https://www.linkedin.com/in/jpdeleonbsap">LinkedIn</a> if you want to get in touch.</p>
 
-<form action="https://formspree.io/jpdeleon.bsap@gmail.com" method="POST" class="form" id="contact-form">
-  <p>You can also send me a quick message using the form below:</p>
-  <div class="row">
-    <div class="col-xs-6">
-      <input type="email" name="_replyto" class="form-control input-lg" placeholder="Email" title="Email">
-    </div>
-    <div class="col-xs-6">
-      <input type="text" name="name" class="form-control input-lg" placeholder="Name" title="Name">
-    </div>
-  </div>
-  <input type="hidden" name="_subject" value="New submission from jpdeleon.github.io">
-  <textarea type="text" name="content" class="form-control input-lg" placeholder="Message" title="Message" required="required" rows="3"></textarea>
-  <input type="text" name="_gotcha" style="display:none">
-  <input type="hidden" name="_next" value="?message=Message sent" />
-
-  <button type="submit" class="btn btn-lg btn-primary">Submit</button>
-</form>
 
 </div>
 
