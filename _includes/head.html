@@ -63,13 +63,13 @@
   <meta property="og:type" content="{% if page.id %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ page.share-img | default: site.avatar | absolute_url }}">
+  <meta property="og:image" content="{{ page.share-img | default: site.share-img | default: site.avatar | absolute_url }}">
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   {% if site.social-network-links.twitter %}<meta name="twitter:site" content="@{{ site.social-network-links.twitter | escape }}">{% endif %}
   <meta name="twitter:title" content="{{ seo_title | strip | escape }}">
   <meta name="twitter:description" content="{{ seo_description | strip_html | normalize_whitespace | escape }}">
-  <meta name="twitter:image" content="{{ page.share-img | default: site.avatar | absolute_url }}">
+  <meta name="twitter:image" content="{{ page.share-img | default: site.share-img | default: site.avatar | absolute_url }}">
 
   {% if site.matomo %}
   {% include matomo.html %}

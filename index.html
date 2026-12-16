@@ -2,19 +2,55 @@
 layout: portfolio
 title: Jerome de Leon
 subtitle: Astronomer · Scientific software developer
+css: "/css/aboutme.css"
+js:
+  - "/js/globe/d3.v5.min.js"
+  - "/js/globe/topojson.v3.min.js"
+  - "/js/globe/globe.js"
 eyebrow: Research / Software / Data
 meta-description: Jerome de Leon discovers exoplanets, develops scientific software, and creates reproducible data analyses.
 ---
+<figure class="globe-figure">
+  <div id="globe-container" data-topo="/js/globe/world-110m.v1.json"></div>
+  <figcaption>
+    I analyze light curves from the <a href="https://muscat-team.github.io/muscatdb" target="_blank">MuSCAT</a> cameras on a global telescope network, which together can follow a target around the clock.
+    <span class="globe-legend"><span class="globe-key globe-key-night"></span>night now, can observe</span>
+    <span class="globe-legend"><span class="globe-key globe-key-day"></span>daytime</span>
+  </figcaption>
+</figure>
+
 <p class="portfolio-lede">I discover and characterize exoplanets, build software for complex data analysis, and create tools that make research and public data easier to explore.</p>
 <div class="portfolio-actions">
   <a class="portfolio-button" href="{{ '/research/' | relative_url }}">Explore astronomy research →</a>
   <a class="portfolio-button secondary" href="{{ '/software/' | relative_url }}">Explore software &amp; data →</a>
 </div>
+<section class="science-strip" aria-labelledby="science-heading">
+  <h2 id="science-heading">Selected results</h2>
+  <div class="science-grid">
+    <a class="science-card" href="https://ui.adsabs.harvard.edu/abs/2023MNRAS.522..750D/abstract">
+      <img src="/img/research/planets_tess.webp" width="1200" height="1117" loading="lazy" alt="Planet radius versus orbital period for known young planets, highlighting TOI-179b">
+      <span class="science-tag">TESS &middot; 2023</span>
+      <span class="science-title">A young sub-Neptune with a measured mass, TOI-179b</span>
+    </a>
+    <a class="science-card" href="https://ui.adsabs.harvard.edu/abs/2021MNRAS.508..195D/abstract">
+      <img src="/img/research/planets_k2.webp" width="1200" height="1125" loading="lazy" alt="Planet radius versus orbital period for K2 planets, with 37 new planets highlighted">
+      <span class="science-tag">K2 &middot; 2021</span>
+      <span class="science-title">37 new planets in overlapping K2 campaigns</span>
+    </a>
+    <a class="science-card" href="https://ui.adsabs.harvard.edu/abs/2015ApJ...806L..10D/abstract">
+      <img src="/img/research/su_aur.webp" width="850" height="435" loading="lazy" alt="Subaru polarized-intensity image of the SU Aur disk showing a tail-like structure">
+      <span class="science-tag">Subaru &middot; 2015</span>
+      <span class="science-title">Tidal-tail structures in the SU Aur disk</span>
+    </a>
+  </div>
+  <p class="science-more"><a href="/research/">More about my research &rarr;</a></p>
+</section>
+
 <section aria-labelledby="selected-work">
   <h2 id="selected-work">Selected work</h2>
   <div class="portfolio-grid">
     <article class="portfolio-card">
-      <img class="project-image" src="{{ '/img/research/planets_k2.png' | relative_url }}" alt="Planet radii and orbital periods for the K2 discovery sample" width="800" height="500">
+      <img class="project-image" src="{{ '/img/research/planets_k2.webp' | relative_url }}" alt="Planet radii and orbital periods for the K2 discovery sample" width="1200" height="1125">
       <p class="eyebrow">Exoplanet research</p>
       <h3>Finding planets in archival observations</h3>
       <p>I led the analysis and validation of 37 planets in overlapping K2 campaigns, combining observations to uncover and characterize planetary signals.</p>
@@ -46,6 +82,7 @@ meta-description: Jerome de Leon discovers exoplanets, develops scientific softw
 <section class="portfolio-band" aria-labelledby="about">
   <h2 id="about">Research experience. Practical tools.</h2>
   <p>I am a Project Assistant Professor at the University of Tokyo, where I also earned my PhD in Astronomy. My work connects observations, statistical modeling, software development, and international collaboration.</p>
+  <p>I also build <a href="https://jpdeleon.github.io/ghostwatch/map/">Tulay Pinoy</a> to monitor public works using satellite imagery and contribute to <a href="https://github.com/enzoampil/fastquant">fastquant</a>. <a href="/projects/">See my projects →</a></p>
   <ul class="text-link-list">
     <li><a href="https://raw.githubusercontent.com/jpdeleon/cv/main-pdf/tex/cv_pubs.pdf">Academic CV (PDF)</a></li>
     <li><a href="https://raw.githubusercontent.com/jpdeleon/cv/main-pdf/tex/resume.pdf">Industry résumé (PDF)</a></li>

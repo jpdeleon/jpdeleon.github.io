@@ -1,0 +1,60 @@
+# Talks, media and community work. Newest first.
+# Rendered on /talks/ and in the CV (via _includes/outreach-list.html).
+# when: date as written (year must be the last 4 characters)
+# kind: talk | media | community
+- when: "Jan 24, 2026"
+  kind: talk
+  title: Resource speaker, Junior High School Career Week
+  venue: St. Joseph's Academy Sariaya (SJASQ), Philippines
+- when: "Dec 2025"
+  kind: media
+  title: Guest on the podcast "Are We Alone?"
+  venue: Spotify
+  url: https://open.spotify.com/episode/2hfoLrrP6TKyKE7mgu6pju?trackId=7BRD7x5pt8Lqa1eGYC4dzj
+- when: "Feb 2024"
+  kind: talk
+  title: Resource speaker, Philippine Astronomy Week 2024
+  venue: PAGASA, Philippines
+- when: "Aug 2023"
+  kind: media
+  title: Guest at Pinoy Scientists "Pathways to Science"
+  venue: Pinoy Scientists
+  url: https://pinoyscientists.com/feature/2023-and-me-pinoy-scientists-year-in-review/
+- when: "Jan 2023"
+  kind: media
+  title: Featured scientist
+  venue: Pinoy Scientists
+  url: https://www.facebook.com/pinoyscientists/posts/pfbid0Lj83pJZaaU35tdSpz5UKgkAodhBqMzudUjCS7z4UV32zqiqmkQzT7LdtpGTsu7Cql
+- when: "Mar 2022"
+  kind: talk
+  title: Resource speaker, Science Week
+  venue: De La Salle Integrated School, Philippines
+- when: "Mar 2021"
+  kind: talk
+  title: Resource speaker
+  venue: Philippine Science High School–Western Visayas Campus, Philippines
+- when: "Mar 2021"
+  kind: community
+  title: Courtesy call with the Director of the Philippine Space Agency (PhilSA)
+  venue: PhilSA, Philippines
+- when: "Jan 2020"
+  kind: talk
+  title: Invited speaker
+  venue: National Institute of Physics, University of the Philippines Diliman
+- when: "Sep 2019"
+  kind: community
+  title: Astronomy Over Coffee (self-funded public astronomy event)
+  venue: UP Diliman Hotel, Philippines
+- when: "2016"
+  kind: community
+  title: Founder, Filipino Astronomy Community
+  venue: Online community
+  url: https://www.facebook.com/groups/filastrocomm
+- when: "Apr 2014"
+  kind: talk
+  title: Invited speaker
+  venue: Philippine Rural High School, Los Baños, Philippines
+- when: "Apr 2013"
+  kind: talk
+  title: Invited speaker
+  venue: St. Joseph's Academy Sariaya (SJASQ) High School, Philippines

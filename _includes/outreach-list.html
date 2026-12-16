@@ -1,0 +1,19 @@
+{%- comment -%} Renders _data/outreach.yml, grouped by year. Used on /talks/ and in the CV. {%- endcomment -%}
+{%- assign year = "" -%}
+<div class="outreach-list">
+{%- for item in site.data.outreach -%}
+  {%- assign item_year = item.when | slice: -4, 4 -%}
+  {%- if item_year != year -%}
+    {%- unless year == "" %}</ol>{% endunless %}
+    <h3 class="outreach-year">{{ item_year }}</h3>
+    <ol class="outreach-items">
+    {%- assign year = item_year -%}
+  {%- endif %}
+    <li class="outreach-item outreach-{{ item.kind }}">
+      <span class="outreach-kind">{{ item.kind }}</span>
+      <span class="outreach-title">{% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</span>
+      <span class="outreach-meta">{{ item.venue }} &middot; {{ item.when }}</span>
+    </li>
+{%- endfor %}
+</ol>
+</div>

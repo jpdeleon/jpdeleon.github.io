@@ -26,7 +26,7 @@ I study transiting exoplanets using space- and ground-based observations. My wor
 [Read de Leon et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021MNRAS.508..195D/abstract)
 
 <figure>
-  <img src="{{ '/img/research/planets_k2.png' | relative_url }}" alt="The K2 discovery sample compared with the wider distribution of known K2 planets" loading="lazy">
+  <img src="{{ '/img/research/planets_k2.webp' | relative_url }}" width="1200" height="1125" alt="The K2 discovery sample compared with the wider distribution of known K2 planets" loading="lazy">
   <figcaption>The planets in de Leon et al. (2021), shown against the K2 planet population represented in the original study.</figcaption>
 </figure>
 
@@ -41,7 +41,7 @@ I study transiting exoplanets using space- and ground-based observations. My wor
 [Read de Leon et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023MNRAS.522..750D/abstract)
 
 <figure>
-  <img src="{{ '/img/research/planets_tess.png' | relative_url }}" alt="Young planets compared with the K2 and TESS planet populations in the original study" loading="lazy">
+  <img src="{{ '/img/research/planets_tess.webp' | relative_url }}" width="1200" height="1117" alt="Young planets compared with the K2 and TESS planet populations in the original study" loading="lazy">
   <figcaption>Young planetary systems in the context of the comparison sample used in the original research figure.</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ I study transiting exoplanets using space- and ground-based observations. My wor
 [Read de Leon et al. (2015)](https://ui.adsabs.harvard.edu/abs/2015ApJ...806L..10D/abstract) · [How the images were processed]({{ '/projects/su-aur-imaging/' | relative_url }})
 
 <figure>
-  <img src="{{ '/img/research/su_aur.png' | relative_url }}" alt="High-resolution Subaru observations showing extended structures around the SU Aur disk" loading="lazy">
+  <img src="{{ '/img/research/su_aur.webp' | relative_url }}" width="850" height="435" alt="High-resolution Subaru observations showing extended structures around the SU Aur disk" loading="lazy">
   <figcaption>High-resolution observations of SU Aur presented in de Leon et al. (2015).</figcaption>
 </figure>
 </section>

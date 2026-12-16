@@ -266,33 +266,11 @@ Developing Astronomy Education and Research in the Philippines, UP Los Baños, P
 ## Outreach Activities
 
 <details markdown="1">
-  <summary markdown="span">▶ Show all (13 activities)</summary>
+  <summary markdown="span">▶ Show all ({{ site.data.outreach | size }} activities)</summary>
 
-Resource speaker for Junior High School Career Week, SJASQ, Philippines, Jan 24, 2026
+{% include outreach-list.html %}
 
-Guest on a podcast titled "Are We Alone?" (published on [Spotify](https://open.spotify.com/episode/2hfoLrrP6TKyKE7mgu6pju?trackId=7BRD7x5pt8Lqa1eGYC4dzj)), Dec 2025
-
-Resource speaker for Philippine Astronomy Week 2024 led by PAGASA, Philippines, Feb 2024
-
-Guest at Pinoy Scientists "Pathways to Science" ([Aug 2023](https://pinoyscientists.com/feature/2023-and-me-pinoy-scientists-year-in-review/))
-
-Featured by Pinoy Scientists ([Jan 2023](https://www.facebook.com/pinoyscientists/posts/pfbid0Lj83pJZaaU35tdSpz5UKgkAodhBqMzudUjCS7z4UV32zqiqmkQzT7LdtpGTsu7Cql))
-
-Resource speaker for Science Week at De La Salle Integrated School, Philippines, Mar 2022
-
-Resource speaker for the Philippine Science High School–Western Visayas Campus, Philippines, Mar 2021
-
-Courtesy call with the Director of the Philippine Space Agency (PhilSA), Mar 2021
-
-Invited speaker at the National Institute of Physics, University of the Philippines Diliman (UPD), Jan 2020
-
-Astronomy Over Coffee (self-funded astronomy event), UP Diliman Hotel, Sep 2019
-
-Founder of the Filipino Astronomy Community ([FAC](https://www.facebook.com/groups/filastrocomm); 2016)
-
-Invited speaker at Philippine Rural High School, Los Baños, Philippines, Apr 2014
-
-Invited speaker at St. Joseph's Academy Sariaya (SJASQ) High School, Philippines, Apr 2013
+See also [Talks & Outreach](/talks/).
 
 </details>
 

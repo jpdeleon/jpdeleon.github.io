@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
 PORTFOLIO_ROUTES = (
-    "/", "/research/", "/software/", "/cv/", "/publications/",
+    "/", "/research/", "/software/", "/projects/", "/talks/", "/cv/", "/publications/",
     "/projects/quicklook/", "/projects/muscatdb/", "/projects/congress/",
     "/projects/su-aur-imaging/",
 )
