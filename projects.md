@@ -34,7 +34,7 @@ Read the case studies for [quicklook](/projects/quicklook/) and [muscatdb](/proj
 
 ### Tulay Pinoy: construction, from space
 
-<a href="https://jpdeleon.github.io/ghostwatch/map/" target="_blank">
+<a href="https://jpdeleon.github.io/ghostwatch/map/" target="_blank" rel="noopener">
   <img src="https://jpdeleon.github.io/ghostwatch/opengraph-image.png" alt="Tulay Pinoy map preview: completed DPWH projects in the Philippines checked against Sentinel-2 satellite imagery" width="1200" height="630" loading="lazy" style="width:100%;height:auto">
 </a>
 
