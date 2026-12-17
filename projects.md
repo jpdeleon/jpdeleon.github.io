@@ -32,13 +32,15 @@ Read the case studies for [quicklook](/projects/quicklook/) and [muscatdb](/proj
 ## Side projects
 
 
-### Tulay Pinoy: construction, from space
+### Mapping Philippine public works with satellite imagery
+
+[Tulay Pinoy](https://tulaypinoy.ph/) inspired me to build this map. I used open data from [BetterGov](https://bettergov.ph/) to expand the range of public works projects it covers.
 
 <a href="https://jpdeleon.github.io/ghostwatch/map/" target="_blank" rel="noopener">
-  <img src="https://jpdeleon.github.io/ghostwatch/opengraph-image.png" alt="Tulay Pinoy map preview: completed DPWH projects in the Philippines checked against Sentinel-2 satellite imagery" width="1200" height="630" loading="lazy" style="width:100%;height:auto">
+  <img src="https://jpdeleon.github.io/ghostwatch/opengraph-image.png" alt="Map of Philippine public works projects checked against Sentinel-2 satellite imagery" width="1200" height="630" loading="lazy" style="width:100%;height:auto">
 </a>
 
-Completed DPWH (public works) projects across the Philippines, mapped from the public record and checked against free Sentinel-2 satellite imagery. The map shows where construction is visible from space and where it is not. It is open source: clone it and point it at any country.
+The map compares projects listed as completed by the Department of Public Works and Highways (DPWH) with Sentinel-2 satellite imagery. It shows where construction is visible from space. The code is open source and can be adapted for other countries.
 
 [Open the map →](https://jpdeleon.github.io/ghostwatch/map/) &middot; [Methodology](https://jpdeleon.github.io/ghostwatch/methodology/) &middot; [Code](https://github.com/jpdeleon/ghostwatch)
 
