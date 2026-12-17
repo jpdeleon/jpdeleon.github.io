@@ -1,5 +1,6 @@
 ---
 layout: page
+css: "/css/talks.css"
 title: CV
 subtitle: Astronomy research, scientific software, teaching, and collaboration.
 meta-description: Jerome de Leon’s experience, education, research contributions, and academic CV and industry résumé downloads.

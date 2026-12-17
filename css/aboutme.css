@@ -10,7 +10,6 @@
   width: 100%;
   height: auto;
   cursor: grab;
-  touch-action: none;
   filter: drop-shadow(0 12px 28px rgba(20, 33, 57, 0.35));
 }
 

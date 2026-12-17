@@ -89,7 +89,9 @@
   }
 
   let dragging = false;
+  // Mouse only: touch swipes over the globe scroll the page instead of rotating it.
   svg.call(d3.drag()
+    .filter(() => !d3.event.touches && !d3.event.button)
     .on('start', () => { dragging = true; })
     .on('drag', () => {
       const r = projection.rotate();
@@ -98,13 +100,19 @@
     })
     .on('end', () => { dragging = false; }));
 
+  // Pause the spin while the globe is scrolled out of view.
+  let onScreen = true;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; }).observe(container);
+  }
+
   const topoUrl = container.getAttribute('data-topo');
   d3.json(topoUrl).then(world => {
     land.datum(topojson.feature(world, world.objects.land));
     draw();
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     d3.timer(() => {
-      if (dragging || document.hidden) return;
+      if (dragging || !onScreen || document.hidden) return;
       const r = projection.rotate();
       projection.rotate([r[0] + SPIN_DEG_PER_FRAME, r[1]]);
       draw();
